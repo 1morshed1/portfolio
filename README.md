@@ -1,4 +1,14 @@
-# Md. Morshed Jamal — Witcher 3 Themed Portfolio
+# Md. Morshed Jamal — Portfolio
+
+Personal portfolio: https://1morshed1.github.io/portfolio/
+
+- `index.html` — the main site. Clean single-page layout with light and dark mode, plain HTML and CSS, no build step and no framework.
+- `witcher.html` — the original Witcher 3 themed edition, linked from the footer. Details below.
+- `cv/Md_Morshed_Jamal_CV.pdf` — the CV linked from the site.
+
+---
+
+## Witcher edition
 
 A personal portfolio website reimagined as a Witcher 3: Wild Hunt experience. Dark fantasy aesthetic with interactive game UI elements, built as a single static HTML page.
 
